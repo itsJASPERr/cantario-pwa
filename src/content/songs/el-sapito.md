@@ -4,7 +4,8 @@ artist: Nicolas Losada
 language: es
 tags:
   - medicina
-bpm: -2
+bpm: 94
+duration_mmss: 04:58
 ---
 [ar: Nicolas Losada]
 [al: Ha Llegado la Medicina]
