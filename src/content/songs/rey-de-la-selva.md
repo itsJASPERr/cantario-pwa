@@ -8,7 +8,7 @@ bpm: 188
 duration_mmss: 3:57
 ---
 [Intro]
-[Dm]...[Gm]...[F]...[C]...[Dm]
+[Dm]------[Gm]------[F]------[C]------[Dm]------
 
 [00:22.00][Dm]Hay una visión, hay un son[F]ido que llega
 [00:25.50]Hay mil ese[C]ncias que curan
@@ -27,7 +27,7 @@ duration_mmss: 3:57
 [01:03.50]El amor y el respeto que se debe al Crea[Dm]dor
 
 [Puente]
-[Gm]...[F]...[C]...[Dm]
+[Dm]------[Gm]------[F]------[C]------[Dm]------
 
 [01:13.00]Hoy ven, can[Gm]temos, dancemos a la [F]vida
 [01:21.50]Porque la medi[C]cina, el rey de la selva
@@ -37,7 +37,7 @@ duration_mmss: 3:57
 [01:34.00]Porque [C]la medicina poderosa, mi sagrada ayahuasca, está hoy a[Dm]quí
 
 [Puente]
-[Gm]...[F]...[C]...[Dm]
+[Dm]------[Gm]------[F]------[C]------[Dm]------
 
 [02:04.00][Dm]La felicidad que llega, la alegría que nos i[F]nunda
 [02:11.00]De [C]tomar el yagecito, escuchar su bella pa[C]labra
@@ -53,7 +53,7 @@ duration_mmss: 3:57
 [02:53.00]Taita Vicente, Fernandito, que su presencia se siente a[Dm]quí
 
 [Puente]
-[Gm]...[F]...[C]...[Dm]
+[Dm]------[Gm]------[F]------[C]------[Dm]------
 
 [03:04.00]Hoy ven, can[Gm]temos, dancemos a la [F]vida
 [03:12.50]Porque la medi[C]cina, el rey de la selva
